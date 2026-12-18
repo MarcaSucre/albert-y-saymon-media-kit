@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albert &amp; Saymon — Press Kit Editorial</title>
+    <meta name="description" content="Press Kit Oficial de Albert & Saymon — Dúo Musical Urbano, Tropical, Merengue y Reggaetón.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Oswald"', 'sans-serif'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        ivory: '#F7F4EE',
+                        sand: '#ECE6DA',
+                        obsidian: '#121110',
+                        charcoal: '#1B1917',
+                        muted: '#6E675F',
+                        gold: '#C69A2B',
+                        goldDeep: '#9A7316',
+                        goldLight: '#E5C76B',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { scroll-padding-top: 76px; }
+        body {
+            background-color: #F7F4EE;
+            color: #121110;
+            overflow-x: hidden;
+        }
+
+        /* Textura sutil tipo papel editorial */
+        .paper-texture {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.03;
+            background-image: radial-gradient(#121110 0.7px, transparent 0.7px);
+            background-size: 16px 16px;
+        }
+
+        .hairline {
+            border-color: rgba(18, 17, 16, 0.14);
+        }
+
+        /* Desvanecido suave solo en la parte inferior para no cortar codos ni hombros */
+        .frameless-fade {
+            -webkit-mask-image: linear-gradient(to bottom, black 78%, transparent 100%);
+            mask-image: linear-gradient(to bottom, black 78%, transparent 100%);
+        }
+
+        .format-tab[aria-selected="true"] {
+            background-color: #C69A2B;
+            color: #121110;
+            border-color: #C69A2B;
+        }
+
+        .print-only { display: none; }
+
+        @media print {
+            .paper-texture, .no-print { display: none !important; }
+            .print-only { display: block !important; }
+            body { background: #FFFFFF !important; }
+            .dark-band { background: #121110 !important; color: #F7F4EE !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            section { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold selection:text-obsidian">
+    <div class="paper-texture" aria-hidden="true"></div>
+
+    <!-- ===================================================================
+         DATOS DEL PROYECTO — EDITA ESTE BLOQUE PARA PERSONALIZAR
+         =================================================================== -->
+    <script>
+        const DUO_DATA = {
+            titulo: "Albert & Saymon — Press Kit Editorial",
+            subtitulo: "Urbano · Tropical · Merengue · Reggaetón · Salsa · Vallenato",
+            edicion: "PRESS KIT OFICIAL · 2026",
+            tagline: "Versatilidad sonora en estudio. Presencia imparable en tarima.",
+            // Foto central recortada manualmente por el usuario
+            fotoCentral: "./img/portada-duo.png",
+            bioCorta: "Originarios de San Felipe, estado Yaracuy (Venezuela), Albert & Saymon ofrecen una propuesta musical versátil y de alto nivel técnico para eventos corporativos, privados, festivales y presentaciones especiales. Combinan sus lanzamientos originales de corte urbano y tropical con un espectáculo en vivo completamente interactivo para poner a todos a bailar y cantar de principio a fin.",
+            pullQuote: "“De San Felipe para cada tarima: show interactivo, tributos de impacto y música propia.”",
+            integrantes: [
+                { nombre: "Albert", user: "@tualberto", userUrl: "https://instagram.com/tualberto", rol: "Voz & Presencia Escénica", nota: "Interpretación, dominio de tarima y conexión directa con el público." },
+                { nombre: "Saymon", user: "@saysaymonn", userUrl: "https://instagram.com/saysaymonn", rol: "Voz, Melodía & Flow", nota: "Versatilidad rítmica entre lo urbano, lo tropical y el merengue." }
+            ],
+            audiencia: [
+                { canal: "Instagram", dato: "@albertysaymon", nota: "Cuenta oficial del dúo", url: "https://instagram.com/albertysaymon" },
+                { canal: "TikTok", dato: "@albertysaymon", nota: "Clips & shows en vivo", url: "https://www.tiktok.com/@albertysaymon" },
+                { canal: "YouTube", dato: "@AlbertYSaymon", nota: "Videoclips & temas oficiales", url: "https://www.youtube.com/@AlbertYSaymon" },
+                { canal: "Sede", dato: "San Felipe", nota: "Yaracuy · Traslado disponible", url: "" }
+            ],
+            singleDestacado: {
+                etiqueta: "LANZAMIENTO DESTACADO",
+                nombre: "Morena",
+                meta: "Urbano / Tropical · Single Oficial",
+                desc: "Uno de los temas insignia del dúo, disponible en plataformas digitales y en su canal oficial de YouTube junto a su repertorio de fusiones urbanas y tropicales.",
+                portada: "./img/single-cover-bw.jpeg",
+                spotify: "https://open.spotify.com/",
+                youtube: "https://www.youtube.com/@AlbertYSaymon"
+            },
+            catalogo: [
+                { num: "01", titulo: "Morena", genero: "Urbano / Tropical", anio: "Single", plays: "YouTube ↗", url: "https://www.youtube.com/@AlbertYSaymon" },
+                { num: "02", titulo: "NQQTV (ft. Jeylin)", genero: "Urbano / Fusión", anio: "Single", plays: "YouTube ↗", url: "https://www.youtube.com/@AlbertYSaymon" },
+                { num: "03", titulo: "Tan Simple (ft. Alex Martínez)", genero: "Urbano / Pop", anio: "Single", plays: "YouTube ↗", url: "https://www.youtube.com/@AlbertYSaymon" },
+                { num: "04", titulo: "Un Segundo", genero: "Melódico / Urbano", anio: "Single", plays: "YouTube ↗", url: "https://www.youtube.com/@AlbertYSaymon" },
+                { num: "05", titulo: "Romántico / 3KxDIA", genero: "Catálogo Oficial", anio: "Singles", plays: "YouTube ↗", url: "https://www.youtube.com/@AlbertYSaymon" }
+            ],
+            videoLive: {
+                titulo: "En Tarima · Albert & Saymon",
+                poster: "./img/show-dueto-bw.jpeg",
+                src: "" // Ej: "./videos/show-reel.mp4"
+            },
+            galeriaLive: [
+                { src: "./img/show-publico.jpeg", alt: "Show en vivo con público lleno" },
+                { src: "./img/show-banda.jpeg", alt: "Formato Banda Completa en tarima" },
+                { src: "./img/show-luces.jpeg", alt: "Presentación nocturna en vivo" }
+            ],
+            formatos: [
+                {
+                    id: "banda",
+                    etiqueta: "Tarifa Base · $280",
+                    titulo: "Formato Banda Completa",
+                    duracion: "2 SETS DE 50 MIN C/U",
+                    resumen: "Presentación en vivo de gran impacto con agrupación musical completa, ideal para eventos corporativos, galas y celebraciones especiales.",
+                    detalles: [
+                        "Instrumentación: Piano, guitarra eléctrica, bajo y batería",
+                        "Duración total: 2 sets de 50 minutos cada uno",
+                        "Show completamente interactivo de principio a fin"
+                    ]
+                },
+                {
+                    id: "pista",
+                    etiqueta: "Tarifa Base · $160",
+                    titulo: "Show Formato Pista (Secuencial)",
+                    duracion: "2 SETS DE 50 MIN C/U",
+                    resumen: "Formato dinámico y versátil con el respaldo de pistas secuenciales de alto fidelidad, perfecto para eventos privados, locales y presentaciones ágiles.",
+                    detalles: [
+                        "Respaldo de pistas secuenciales de alta fidelidad",
+                        "Duración total: 2 sets de 50 minutos cada uno",
+                        "Laptop y equipos de reproducción propios incluidos"
+                    ]
+                }
+            ],
+            repertorio: [
+                { tipo: "Tributos Bailables de Alto Impacto", detalle: "Servando & Florentino, Guaco y Chino & Nacho." },
+                { tipo: "Tributo Especial en Íntimo", detalle: "Lo mejor de la música romántica y Sin Bandera." },
+                { tipo: "Música Original & Variada", detalle: "Repertorio propio urbano/tropical + merengue, reggaetón, salsa y vallenato para todo tipo de público." }
+            ],
+            rider: [
+                "Laptop y equipos de reproducción propios incluidos",
+                "Personal técnico / Manejo de redes y equipos incluido",
+                "Logística y transporte local incluido (casco central de San Felipe)",
+                "Fuera de San Felipe se calculan costos adicionales de traslado y logística"
+            ],
+            contacto: {
+                ciudad: "San Felipe, Yaracuy · Venezuela · Cobertura local y traslados",
+                whatsappNum: "584125772791",
+                whatsappTxt: "0412-5772791",
+                correo: "booking@albertysaymon.com",
+                instagram: "@Albertysaymon",
+                instagramUrl: "https://instagram.com/albertysaymon",
+                tiktok: "@albertysaymon",
+                tiktokUrl: "https://tiktok.com/@albertysaymon"
+            }
+        };
+    </script>
+
+    <!-- NAVEGACIÓN OSCURA DE ESCENARIO -->
+    <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-ivory/10 text-ivory no-print">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 h-14 flex items-center justify-between">
+            <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gold" id="top-edition">PRESS KIT · 2026</span>
+            <nav class="hidden md:flex items-center gap-8 text-[11px] font-mono uppercase tracking-[0.18em] text-ivory/70">
+                <a href="#propuesta" class="hover:text-gold transition-colors">Propuesta</a>
+                <a href="#show" class="hover:text-gold transition-colors">Show en Vivo</a>
+                <a href="#musica" class="hover:text-gold transition-colors">Música</a>
+                <a href="#booking" class="hover:text-gold transition-colors">Booking</a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <button onclick="window.print()" class="text-[11px] font-mono uppercase tracking-wider text-ivory/70 hover:text-ivory transition-colors">
+                    PDF
+                </button>
+                <a href="#booking" class="px-4 py-1.5 bg-gold text-obsidian font-semibold text-[11px] font-mono uppercase tracking-wider hover:bg-goldLight transition-colors">
+                    Booking
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+
+        <!-- ===============================================================
+             PORTADA DE ESCENARIO (DUO AL CENTRO + NOMBRES FLANQUEANDO + FONDO TRASLÚCIDO CON LUCES)
+             =============================================================== -->
+        <section class="dark-band relative bg-obsidian text-ivory overflow-hidden border-b border-gold/25">
+            <!-- CAPA 1: Collage Traslúcido B&W sin costuras verticales -->
+            <div class="absolute inset-0 pointer-events-none select-none overflow-hidden" aria-hidden="true">
+                <img src="./img/show-banda.jpeg" alt="" class="absolute inset-y-0 left-0 w-[42%] h-full object-cover grayscale contrast-125 opacity-35" style="-webkit-mask-image: linear-gradient(to right, black 55%, transparent 100%); mask-image: linear-gradient(to right, black 55%, transparent 100%);">
+                <img src="./img/show-luces.jpeg" alt="" class="absolute inset-y-0 right-0 w-[42%] h-full object-cover grayscale contrast-125 opacity-35" style="-webkit-mask-image: linear-gradient(to left, black 55%, transparent 100%); mask-image: linear-gradient(to left, black 55%, transparent 100%);">
+                <img src="./img/show-publico.jpeg" alt="" class="absolute inset-y-0 left-[22%] w-[56%] h-full object-cover grayscale contrast-125 opacity-30" style="-webkit-mask-image: linear-gradient(to right, transparent 0%, black 22%, black 78%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, black 22%, black 78%, transparent 100%);">
+            </div>
+
+            <!-- CAPA 2: Efectos de Luces de Escenario (Haces Volumétricos Dorados + Destellos) -->
+            <div class="absolute inset-0 pointer-events-none" aria-hidden="true"
+                 style="background:
+                    radial-gradient(ellipse 56% 62% at 50% 46%, rgba(229,199,107,0.52) 0%, rgba(198,154,43,0.24) 38%, rgba(18,17,16,0.68) 82%),
+                    conic-gradient(from 148deg at 14% -8%, transparent 0deg, rgba(229,199,107,0.34) 16deg, transparent 36deg),
+                    conic-gradient(from 188deg at 86% -8%, transparent 0deg, rgba(229,199,107,0.34) 16deg, transparent 36deg),
+                    conic-gradient(from 168deg at 50% -12%, transparent 0deg, rgba(255,232,163,0.26) 14deg, transparent 28deg),
+                    linear-gradient(to bottom, rgba(18,17,16,0.48) 0%, transparent 26%, rgba(18,17,16,0.92) 96%);">
+            </div>
+
+            <!-- CAPA 2B: Destellos de Brillo de Tarima -->
+            <div class="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
+                <div class="absolute top-12 left-[18%] w-56 h-56 rounded-full bg-goldLight/20 blur-3xl"></div>
+                <div class="absolute top-12 right-[18%] w-56 h-56 rounded-full bg-goldLight/20 blur-3xl"></div>
+                <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[420px] h-[320px] rounded-full bg-gold/25 blur-3xl"></div>
+            </div>
+
+            <!-- CONTENIDO CENTRAL DE PORTADA -->
+            <div class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 pt-7 sm:pt-10">
+                <!-- Eyebrow Superior -->
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-2 pb-4 border-b border-ivory/15">
+                    <span class="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-gold">
+                        ● Dúo Musical · San Felipe, Venezuela
+                    </span>
+                    <p id="cover-genres" class="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-ivory/75 text-center">
+                        Urbano · Tropical · Merengue · Reggaetón · Salsa · Vallenato
+                    </p>
+                </div>
+
+                <!-- Escenario Principal: ALBERT | FOTO CENTRAL | SAYMON -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 items-center pt-4 lg:pt-2">
+                    <!-- ALBERT (Izquierda, centrado verticalmente junto a Albert) -->
+                    <div class="lg:col-span-3 text-center lg:text-right z-20 lg:pr-2 lg:pb-10 order-1">
+                        <span class="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/90 block mb-1">
+                            <a href="https://instagram.com/tualberto" target="_blank" rel="noopener noreferrer" class="hover:text-ivory transition-colors">@tualberto ↗</a>
+                        </span>
+                        <h1 class="font-display uppercase font-bold tracking-tight leading-[0.88] text-6xl sm:text-7xl lg:text-[5.5rem] text-ivory drop-shadow-[0_6px_28px_rgba(0,0,0,0.9)]">
+                            ALBERT
+                        </h1>
+                        <span class="hidden lg:inline-block mt-2 font-mono text-[10px] uppercase tracking-[0.24em] text-ivory/70">Voz · Presencia</span>
+                    </div>
+
+                    <!-- FOTO CENTRAL DEL DÚO (Más grande, al ras de la barra inferior) -->
+                    <div class="lg:col-span-6 self-end flex justify-center items-end order-3 lg:order-2 mt-2 lg:-mt-6">
+                        <div id="central-photo-wrap" class="w-full max-w-[600px] flex items-end justify-center">
+                            <!-- JS inserta Albert y saymon clean.png -->
+                        </div>
+                    </div>
+
+                    <!-- SAYMON (Derecha, centrado verticalmente junto a Saymon) -->
+                    <div class="lg:col-span-3 text-center lg:text-left z-20 lg:pl-2 lg:pb-10 order-2 lg:order-3 mt-1 lg:mt-0">
+                        <span class="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/90 block mb-1">
+                            <a href="https://instagram.com/saysaymonn" target="_blank" rel="noopener noreferrer" class="hover:text-ivory transition-colors">@saysaymonn ↗</a>
+                        </span>
+                        <div class="font-display uppercase font-bold tracking-tight leading-[0.88] text-6xl sm:text-7xl lg:text-[5.5rem] text-gold drop-shadow-[0_6px_28px_rgba(0,0,0,0.9)]">
+                            SAYMON
+                        </div>
+                        <span class="hidden lg:inline-block mt-2 font-mono text-[10px] uppercase tracking-[0.24em] text-ivory/70">Voz · Flow</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BARRA INFERIOR DE ACCIÓN (Sin espacios muertos) -->
+            <div class="relative z-20 bg-obsidian/80 backdrop-blur-md border-t border-gold/25">
+                <div class="max-w-6xl mx-auto px-5 sm:px-8 py-5 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+                    <p id="cover-tagline" class="font-serif italic text-xl sm:text-2xl text-ivory/95 max-w-xl">
+                        Versatilidad sonora en estudio. Presencia imparable en tarima.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-3 shrink-0 no-print">
+                        <a href="#show" class="px-6 py-3 bg-gold text-obsidian font-mono text-xs font-semibold uppercase tracking-widest hover:bg-goldLight transition-colors">
+                            Formatos &amp; Tarifas ↓
+                        </a>
+                        <a href="#musica" class="px-6 py-3 border border-ivory/30 text-ivory font-mono text-xs uppercase tracking-widest hover:border-gold hover:text-gold transition-colors">
+                            Escuchar Música ↓
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             SPREAD 1: LA PROPUESTA (PULL-QUOTE + ARTISTAS + AUDIENCIA)
+             =============================================================== -->
+        <section id="propuesta" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24 border-b hairline">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Izquierda: Pull Quote Editorial + Bio -->
+                <div class="lg:col-span-6 flex flex-col justify-between">
+                    <div>
+                        <span class="font-mono text-[11px] uppercase tracking-widest text-goldDeep">El Proyecto</span>
+                        <blockquote id="pull-quote" class="font-serif italic text-3xl sm:text-5xl text-obsidian leading-tight mt-4"></blockquote>
+                    </div>
+                    <p id="bio-corta" class="text-base text-muted leading-relaxed mt-8 pt-8 border-t hairline"></p>
+                </div>
+
+                <!-- Derecha: Perfiles en Lista Limpia + Tabla de Audiencia -->
+                <div class="lg:col-span-6 space-y-10">
+                    <div id="members-list" class="divide-y hairline border-y hairline"></div>
+
+                    <div>
+                        <p class="font-mono text-[11px] uppercase tracking-widest text-muted mb-4">Huella Digital</p>
+                        <div id="audience-strip" class="grid grid-cols-2 gap-x-6 gap-y-5"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             SPREAD 2: SHOW EN VIVO INTERACTIVO (BAND OSCURA + DORADO)
+             =============================================================== -->
+        <section id="show" class="dark-band bg-obsidian text-ivory py-16 sm:py-24">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 pb-8 border-b border-ivory/15">
+                    <div>
+                        <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-gold">Experiencia en Tarima</span>
+                        <h2 class="font-display text-4xl sm:text-6xl uppercase font-bold tracking-tight mt-2">
+                            Booking &amp; Formatos de Show
+                        </h2>
+                    </div>
+                    <!-- Selector interactivo de formatos -->
+                    <div id="format-tabs" class="flex flex-wrap gap-2 no-print"></div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                    <!-- Detalle del Formato Seleccionado (Web) + Todos los Formatos (PDF) -->
+                    <div class="lg:col-span-6 space-y-8">
+                        <div id="format-detail" class="min-h-[240px] no-print"></div>
+                        <div id="format-print-all" class="print-only space-y-5"></div>
+
+                        <!-- Repertorio & Shows Temáticos -->
+                        <div class="pt-6 border-t border-ivory/15">
+                            <p class="font-mono text-[11px] uppercase tracking-widest text-gold mb-3">Repertorio &amp; Shows Temáticos</p>
+                            <div id="repertorio-list" class="space-y-2.5 text-xs sm:text-sm text-ivory/80"></div>
+                        </div>
+
+                        <!-- Inclusiones & Cobertura -->
+                        <div class="pt-6 border-t border-ivory/15">
+                            <p class="font-mono text-[11px] uppercase tracking-widest text-gold mb-3">Todas las modalidades incluyen</p>
+                            <ul id="rider-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 font-mono text-xs text-ivory/75"></ul>
+                        </div>
+                    </div>
+
+                    <!-- Galería / Video en Vivo (Sin marco grueso, limpio) -->
+                    <div class="lg:col-span-6 space-y-3">
+                        <div id="live-video-wrap" class="aspect-video w-full bg-charcoal flex items-center justify-center overflow-hidden"></div>
+                        <div id="live-gallery-strip" class="grid grid-cols-3 gap-3"></div>
+                        <div class="flex items-center justify-between pt-1 font-mono text-[11px] text-ivory/50 uppercase tracking-wider">
+                            <span id="live-video-label">En Tarima · Albert &amp; Saymon</span>
+                            <span class="text-gold">● En Vivo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             SPREAD 3: CATÁLOGO MUSICAL (Solo web — se oculta en PDF)
+             =============================================================== -->
+        <section id="musica" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24 border-b hairline no-print">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Izquierda: Single Destacado -->
+                <div class="lg:col-span-5">
+                    <span id="single-tag" class="font-mono text-[11px] uppercase tracking-widest text-goldDeep">ÚLTIMO LANZAMIENTO</span>
+                    <div id="single-box" class="mt-4"></div>
+                </div>
+
+                <!-- Derecha: Lista de Catálogo tipo Discografía -->
+                <div class="lg:col-span-7">
+                    <div class="flex items-baseline justify-between mb-6 pb-3 border-b hairline">
+                        <h2 class="font-display text-3xl sm:text-4xl uppercase font-bold">Catálogo Selecto</h2>
+                        <span class="font-mono text-[11px] uppercase tracking-widest text-muted">Streaming</span>
+                    </div>
+                    <div id="catalog-list" class="divide-y hairline border-b hairline"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             SPREAD 4: BOOKING DIRECTO
+             =============================================================== -->
+        <section id="booking" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-10">
+                <div>
+                    <span class="font-mono text-[11px] uppercase tracking-widest text-goldDeep">Contrataciones &amp; Prensa</span>
+                    <h2 class="font-display text-4xl sm:text-6xl uppercase font-bold tracking-tight mt-2">
+                        Reserva tu fecha.
+                    </h2>
+                    <p id="booking-city" class="font-mono text-xs uppercase tracking-widest text-muted mt-3"></p>
+                </div>
+
+                <div class="flex flex-wrap gap-3">
+                    <a id="btn-wa" href="#" target="_blank" rel="noopener noreferrer"
+                       class="px-7 py-4 bg-obsidian text-ivory font-mono text-xs uppercase tracking-widest hover:bg-gold hover:text-obsidian transition-colors text-center">
+                        WhatsApp · <span id="wa-label">0412-5772791</span> ↗
+                    </a>
+                    <a id="btn-ig" href="#" target="_blank" rel="noopener noreferrer"
+                       class="px-6 py-4 border border-obsidian text-obsidian font-mono text-xs uppercase tracking-widest hover:bg-sand transition-colors text-center">
+                        Instagram
+                    </a>
+                    <a id="btn-tiktok" href="#" target="_blank" rel="noopener noreferrer"
+                       class="px-6 py-4 border hairline text-muted font-mono text-xs uppercase tracking-widest hover:border-obsidian hover:text-obsidian transition-colors text-center">
+                        TikTok
+                    </a>
+                    <a id="btn-mail" href="#"
+                       class="px-6 py-4 border hairline text-muted font-mono text-xs uppercase tracking-widest hover:border-obsidian hover:text-obsidian transition-colors text-center">
+                        Correo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t hairline py-6 text-center font-mono text-[10px] uppercase tracking-[0.25em] text-muted">
+        ALBERT &amp; SAYMON · ELECTRONIC PRESS KIT 2026
+    </footer>
+
+    <!-- LIGHTBOX MODAL PARA FOTOS DE CONCIERTO -->
+    <div id="photo-lightbox" class="fixed inset-0 z-50 hidden bg-obsidian/95 backdrop-blur-md flex items-center justify-center p-4 sm:p-8 no-print" role="dialog" aria-modal="true" aria-label="Vista ampliada">
+        <button id="lb-close" type="button" class="absolute top-5 right-6 text-ivory/75 hover:text-gold font-mono text-2xl leading-none px-2 py-1" aria-label="Cerrar">✕</button>
+        <button id="lb-prev" type="button" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-10 h-10 border border-ivory/25 text-ivory hover:border-gold hover:text-gold font-mono text-lg flex items-center justify-center bg-obsidian/60" aria-label="Anterior">‹</button>
+        <div class="max-w-5xl w-full flex flex-col items-center">
+            <img id="lb-img" src="" alt="" class="max-h-[80vh] w-auto max-w-full object-contain shadow-2xl">
+            <p id="lb-caption" class="font-mono text-xs uppercase tracking-widest text-gold mt-4 text-center"></p>
+        </div>
+        <button id="lb-next" type="button" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-10 h-10 border border-ivory/25 text-ivory hover:border-gold hover:text-gold font-mono text-lg flex items-center justify-center bg-obsidian/60" aria-label="Siguiente">›</button>
+    </div>
+
+    <!-- ===================================================================
+         LÓGICA DE RENDERIZADO E INTERACTIVIDAD
+         =================================================================== -->
+    <script>
+        (function init() {
+            const d = DUO_DATA;
+
+            document.getElementById('top-edition').textContent = d.edicion;
+            document.getElementById('cover-genres').textContent = d.subtitulo;
+            document.getElementById('cover-tagline').textContent = d.tagline;
+            document.getElementById('pull-quote').textContent = d.pullQuote;
+            document.getElementById('bio-corta').textContent = d.bioCorta;
+
+            // Foto central en PNG transparente limpio (al ras de la barra inferior)
+            const photoWrap = document.getElementById('central-photo-wrap');
+            if (d.fotoCentral) {
+                photoWrap.innerHTML = `<img src="${d.fotoCentral}" alt="${d.titulo}" class="w-full h-auto max-h-[560px] object-contain object-bottom block drop-shadow-[0_0_40px_rgba(229,199,107,0.22)] drop-shadow-[0_18px_36px_rgba(0,0,0,0.75)]">`;
+            } else {
+                // Silueta editorial limpia sin borde ni caja
+                photoWrap.innerHTML = `
+                    <div class="w-full h-full flex flex-col items-center justify-end pb-8 text-center bg-gradient-to-t from-sand/90 via-sand/40 to-transparent">
+                        <svg class="w-48 h-64 text-obsidian/20 mb-2" viewBox="0 0 200 260" fill="currentColor" aria-hidden="true">
+                            <circle cx="72" cy="64" r="28"/>
+                            <path d="M24 220c0-42 22-72 48-72s48 30 48 72H24z"/>
+                            <circle cx="132" cy="72" r="26"/>
+                            <path d="M88 220c0-38 20-66 44-66s44 28 44 66H88z"/>
+                        </svg>
+                        <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-goldDeep">Espacio Foto Central (Sin Marco)</span>
+                        <span class="font-serif italic text-sm text-muted mt-1">Ideal retrato limpio o PNG recortado</span>
+                    </div>
+                `;
+            }
+
+            // Integrantes en lista editorial
+            document.getElementById('members-list').innerHTML = d.integrantes.map(m => `
+                <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
+                    <div class="min-w-0">
+                        <h3 class="font-display text-2xl uppercase font-bold">${m.nombre}</h3>
+                        <p class="font-mono text-[11px] uppercase tracking-wider text-goldDeep break-words">
+                            <a href="${m.userUrl}" target="_blank" rel="noopener noreferrer" class="underline decoration-gold/60 underline-offset-4 hover:text-obsidian transition-colors">${m.user} ↗</a>
+                            <span class="text-muted"> · ${m.rol}</span>
+                        </p>
+                    </div>
+                    <p class="text-sm text-muted sm:max-w-[240px] sm:text-right shrink-0">${m.nota}</p>
+                </div>
+            `).join('');
+
+            // Audiencia
+            document.getElementById('audience-strip').innerHTML = d.audiencia.map(a => {
+                const content = `
+                    <div class="font-display text-xl sm:text-2xl font-bold text-obsidian break-words ${a.url ? 'group-hover:text-goldDeep transition-colors' : ''}">
+                        ${a.dato}${a.url ? ' <span class="text-sm font-mono text-goldDeep">↗</span>' : ''}
+                    </div>
+                    <div class="font-mono text-[10px] uppercase tracking-wider text-goldDeep mt-0.5">${a.canal}</div>
+                    <div class="text-xs text-muted">${a.nota}</div>
+                `;
+                return a.url
+                    ? `<a href="${a.url}" target="_blank" rel="noopener noreferrer" class="group block min-w-0 border-l hairline pl-4 hover:border-gold transition-colors">${content}</a>`
+                    : `<div class="min-w-0 border-l hairline pl-4">${content}</div>`;
+            }).join('');
+
+            // Tabs interactivos de Formatos de Show
+            const tabsEl = document.getElementById('format-tabs');
+            const detailEl = document.getElementById('format-detail');
+
+            function renderFormat(index) {
+                const f = d.formatos[index];
+                tabsEl.querySelectorAll('.format-tab').forEach((btn, i) => {
+                    btn.setAttribute('aria-selected', i === index ? 'true' : 'false');
+                });
+                detailEl.innerHTML = `
+                    <div class="flex items-center gap-3 font-mono text-xs text-gold uppercase tracking-widest mb-3">
+                        <span>${f.etiqueta}</span>
+                        <span>·</span>
+                        <span>${f.duracion}</span>
+                    </div>
+                    <h3 class="font-display text-3xl sm:text-4xl uppercase font-bold text-ivory">${f.titulo}</h3>
+                    <p class="text-ivory/75 text-base leading-relaxed mt-3">${f.resumen}</p>
+                    <ul class="mt-6 space-y-2 font-mono text-xs text-ivory/85">
+                        ${f.detalles.map(item => `<li class="flex items-center gap-2.5"><span class="text-gold">—</span><span>${item}</span></li>`).join('')}
+                    </ul>
+                `;
+            }
+
+            tabsEl.innerHTML = d.formatos.map((f, i) => `
+                <button type="button" class="format-tab px-4 py-2 border border-ivory/25 font-mono text-xs uppercase tracking-wider text-ivory/80 hover:border-gold transition-colors" aria-selected="${i === 0 ? 'true' : 'false'}" data-idx="${i}">
+                    0${i + 1} · ${f.etiqueta}
+                </button>
+            `).join('');
+
+            tabsEl.addEventListener('click', (e) => {
+                const btn = e.target.closest('.format-tab');
+                if (btn) renderFormat(Number(btn.dataset.idx));
+            });
+            renderFormat(0);
+
+            // Bloque completo de formatos solo para exportación PDF
+            document.getElementById('format-print-all').innerHTML = d.formatos.map(f => `
+                <div class="border-l-2 border-gold pl-4">
+                    <div class="font-mono text-[11px] text-gold uppercase tracking-widest">${f.etiqueta} · ${f.duracion}</div>
+                    <h3 class="font-display text-2xl uppercase font-bold text-ivory mt-1">${f.titulo}</h3>
+                    <p class="text-ivory/80 text-xs leading-relaxed mt-1">${f.resumen}</p>
+                    <ul class="mt-2 space-y-1 font-mono text-[11px] text-ivory/85">
+                        ${f.detalles.map(item => `<li>— ${item}</li>`).join('')}
+                    </ul>
+                </div>
+            `).join('');
+
+            // Repertorio & Inclusiones
+            document.getElementById('repertorio-list').innerHTML = d.repertorio.map(item =>
+                `<div><span class="font-semibold text-ivory">${item.tipo}:</span> <span class="text-ivory/70">${item.detalle}</span></div>`
+            ).join('');
+
+            document.getElementById('rider-list').innerHTML = d.rider.map(r =>
+                `<li class="flex items-start gap-2"><span class="text-gold">◆</span><span>${r}</span></li>`
+            ).join('');
+
+            // Video Reel / Foto Principal en Tarima + Galería (Clickables para ampliar)
+            const livePhotos = [];
+            const vWrap = document.getElementById('live-video-wrap');
+            document.getElementById('live-video-label').textContent = d.videoLive.titulo;
+            if (d.videoLive.src) {
+                vWrap.innerHTML = `<video src="${d.videoLive.src}" controls playsinline class="w-full h-full object-cover"></video>`;
+            } else if (d.videoLive.poster) {
+                livePhotos.push({ src: d.videoLive.poster, alt: d.videoLive.titulo });
+                vWrap.innerHTML = `
+                    <button type="button" data-lb-idx="0" class="group relative w-full h-full block cursor-zoom-in text-left">
+                        <img src="${d.videoLive.poster}" alt="${d.videoLive.titulo}" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500">
+                        <span class="no-print absolute bottom-3 right-3 px-2.5 py-1 bg-obsidian/80 border border-gold/40 font-mono text-[10px] uppercase tracking-wider text-gold opacity-0 group-hover:opacity-100 transition-opacity">Ampliar ⤢</span>
+                    </button>
+                `;
+            } else {
+                vWrap.innerHTML = `
+                    <div class="text-center p-6 space-y-2">
+                        <div class="w-12 h-12 mx-auto rounded-full border border-gold flex items-center justify-center text-gold text-sm">▶</div>
+                        <p class="font-display text-xl uppercase tracking-wider text-ivory">${d.videoLive.titulo}</p>
+                        <p class="font-mono text-[11px] text-ivory/45">Espacio para video resumen en tarima</p>
+                    </div>
+                `;
+            }
+
+            const galleryStartIdx = livePhotos.length;
+            d.galeriaLive.forEach(img => livePhotos.push(img));
+
+            document.getElementById('live-gallery-strip').innerHTML = d.galeriaLive.map((img, i) => `
+                <button type="button" data-lb-idx="${galleryStartIdx + i}" class="group relative aspect-[4/3] overflow-hidden bg-charcoal cursor-zoom-in block w-full">
+                    <img src="${img.src}" alt="${img.alt}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </button>
+            `).join('');
+
+            // Lightbox
+            const lb = document.getElementById('photo-lightbox');
+            const lbImg = document.getElementById('lb-img');
+            const lbCap = document.getElementById('lb-caption');
+            let lbIdx = 0;
+
+            function openLightbox(idx) {
+                if (!livePhotos.length) return;
+                lbIdx = (idx + livePhotos.length) % livePhotos.length;
+                lbImg.src = livePhotos[lbIdx].src;
+                lbImg.alt = livePhotos[lbIdx].alt || '';
+                lbCap.textContent = `${lbIdx + 1} / ${livePhotos.length} — ${livePhotos[lbIdx].alt || 'En Tarima'}`;
+                lb.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeLightbox() {
+                lb.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+
+            document.getElementById('show').addEventListener('click', (e) => {
+                const trigger = e.target.closest('[data-lb-idx]');
+                if (trigger) openLightbox(Number(trigger.dataset.lbIdx));
+            });
+            document.getElementById('lb-close').addEventListener('click', closeLightbox);
+            document.getElementById('lb-prev').addEventListener('click', () => openLightbox(lbIdx - 1));
+            document.getElementById('lb-next').addEventListener('click', () => openLightbox(lbIdx + 1));
+            lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
+            document.addEventListener('keydown', (e) => {
+                if (lb.classList.contains('hidden')) return;
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') openLightbox(lbIdx - 1);
+                if (e.key === 'ArrowRight') openLightbox(lbIdx + 1);
+            });
+
+            // Single Destacado
+            const s = d.singleDestacado;
+            document.getElementById('single-tag').textContent = s.etiqueta;
+            const coverArt = s.portada
+                ? `<img src="${s.portada}" alt="${s.nombre}" class="w-full h-full object-cover">`
+                : `<div class="w-full h-full bg-obsidian text-ivory flex flex-col items-center justify-center p-8 text-center">
+                        <span class="font-mono text-[10px] uppercase tracking-[0.25em] text-gold mb-2">SINGLE COVER</span>
+                        <span class="font-display text-3xl uppercase">${s.nombre}</span>
+                   </div>`;
+
+            document.getElementById('single-box').innerHTML = `
+                <div class="aspect-square w-full overflow-hidden bg-sand">${coverArt}</div>
+                <h3 class="font-display text-3xl uppercase font-bold mt-5">${s.nombre}</h3>
+                <p class="font-mono text-xs text-goldDeep uppercase tracking-wider mt-1">${s.meta}</p>
+                <p class="text-sm text-muted leading-relaxed mt-3">${s.desc}</p>
+                <div class="flex gap-4 mt-5 font-mono text-xs uppercase tracking-wider">
+                    <a href="${s.spotify}" target="_blank" rel="noopener noreferrer" class="border-b border-obsidian pb-0.5 hover:text-goldDeep hover:border-goldDeep transition-colors">Spotify ↗</a>
+                    <a href="${s.youtube}" target="_blank" rel="noopener noreferrer" class="border-b border-obsidian pb-0.5 hover:text-goldDeep hover:border-goldDeep transition-colors">YouTube ↗</a>
+                </div>
+            `;
+
+            // Catálogo tipo Tracklist
+            document.getElementById('catalog-list').innerHTML = d.catalogo.map(c => `
+                <a href="${c.url}" target="_blank" rel="noopener noreferrer" class="group py-4 flex items-center justify-between gap-4 hover:bg-sand/50 px-2 transition-colors">
+                    <div class="flex items-baseline gap-4 min-w-0">
+                        <span class="font-mono text-xs text-goldDeep shrink-0">${c.num}</span>
+                        <div class="min-w-0">
+                            <div class="font-display text-xl sm:text-2xl uppercase font-bold group-hover:text-goldDeep transition-colors break-words">${c.titulo}</div>
+                            <div class="font-mono text-[11px] text-muted">${c.genero} · ${c.anio}</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 font-mono text-xs shrink-0">
+                        <span class="hidden sm:inline text-muted">${c.plays}</span>
+                        <span class="text-obsidian group-hover:text-goldDeep">↗</span>
+                    </div>
+                </a>
+            `).join('');
+
+            // Booking
+            document.getElementById('booking-city').textContent = d.contacto.ciudad;
+            document.getElementById('btn-wa').href = `https://wa.me/${d.contacto.whatsappNum}?text=${encodeURIComponent("Hola, vi el Press Kit de Albert & Saymon y quiero consultar disponibilidad.")}`;
+            document.getElementById('wa-label').textContent = d.contacto.whatsappTxt;
+            document.getElementById('btn-mail').href = `mailto:${d.contacto.correo}`;
+            document.getElementById('btn-ig').href = d.contacto.instagramUrl;
+            document.getElementById('btn-ig').textContent = `IG ${d.contacto.instagram}`;
+            document.getElementById('btn-tiktok').href = d.contacto.tiktokUrl;
+            document.getElementById('btn-tiktok').textContent = `TikTok ${d.contacto.tiktok}`;
+        })();
+    </script>
+</body>
+</html>
